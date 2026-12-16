@@ -7,15 +7,15 @@ that sends as written.
 
 import os
 
-ENTRY = """FORMULA — 3 sentences, 1 question, breakup follow-up. Fill 6 brackets; any bracket over 30 seconds means the prospect isn't researched enough.
-SUBJECTS (pick 1): 1) [Company] + [outcome] 2) quick question, [Name] 3) [pain] at [Company]? 4) worth 60 seconds?
+ENTRY = """FORMULA: 1 observation + 1 cost + 1 proof + 1 yes/no ask = the whole email. Fill 8 brackets, delete nothing else.
+SUBJECTS (pick 1): 1) [observation] at [Company] 2) [X hrs] back weekly? 3) how [peer] fixed [pain] 4) [Name], one idea
 EMAIL:
-Hi [First name] — noticed [one verifiable detail] at [Company], which usually means [pain] eats [X hours/$] a week. [Product] cuts that by [mechanism]; [similar company] saw [result] in [timeframe]. Open to a 2-line summary for your team?
-[Your name]
-P.S. Wrong person? A name to try instead helps.
-FOLLOW-UP (Day 5, last one, send as written):
-I'll close the loop after this. Reply 1 and I send the summary, 2 and I check back next quarter, or 3 and I never email again. Any number takes two seconds — silence leaves us both guessing.
-RULES: body ≤60 words, one question mark total. Subjects ≤4 words, lowercase, no punctuation tricks. Stop after the follow-up; a third email halves trust and adds nothing."""
+Hi [First name] — [observation: what, where, when] suggests [Company] loses about [X hours/$] a week to [pain]. [Product] fixes it by [mechanism, ≤6 words]. [Peer, same size/industry] cut that cost [X%] in [timeframe], with no [extra hires/migration].
+Should I send the 1-page breakdown of their setup, mapped to [Company]? Reply 'send' — 2 minutes to read, and a no costs nothing.
+[Your name], [role]
+FOLLOW-UP (Day 3, send as written):
+Quick check on the breakdown — want it sent over, or is that cost already handled? Either answer closes this out cleanly.
+QA BEFORE SEND: opener 100% verifiable; numbers real or removed; body ≤85 words; exactly 1 ask; 0 links/attachments/jargon. Tue–Thu, 8–10am their time. Any bracket unfilled = do not send."""
 
 
 def main() -> None:
