@@ -7,15 +7,15 @@ that sends as written.
 
 import os
 
-ENTRY = """FORMULA — send within 14 days of a real trigger: funding, hiring, launch, expansion. Fill 7 brackets, 2 minutes per prospect.
-SUBJECTS (pick 1): 1) congrats on [trigger] 2) [Company]'s next [number] hires 3) after the [launch/raise] 4) [Name] — scaling [team]?
+ENTRY = """FORMULA — 3 sentences, 1 question, breakup follow-up. Fill 6 brackets; any bracket over 30 seconds means the prospect isn't researched enough.
+SUBJECTS (pick 1): 1) [Company] + [outcome] 2) quick question, [Name] 3) [pain] at [Company]? 4) worth 60 seconds?
 EMAIL:
-Hi [First name] — congrats on [trigger + date] at [Company]. That growth usually breaks [process] first: [bottleneck] starts costing [hours/$] weekly. [Product] removes that step by [one mechanism]; [similar company] handled [X% more volume] with the same team.
-Want the 3-bullet version for [Company]? Reply 'yes' — 60 seconds to read, no call attached.
+Hi [First name] — noticed [one verifiable detail] at [Company], which usually means [pain] eats [X hours/$] a week. [Product] cuts that by [mechanism]; [similar company] saw [result] in [timeframe]. Open to a 2-line summary for your team?
 [Your name]
-FOLLOW-UP (Day 4, same thread, send as written):
-Still happy to send those 3 bullets, or has the rush settled? Yes or no both work — no reply and I'll assume the timing is wrong, not the idea.
-RULES: verify trigger and date publicly; never guess. Subject ≤5 words, body ≤80 words, 1 ask, 0 links. No trigger, no email — that rule is the personalization."""
+P.S. Wrong person? A name to try instead helps.
+FOLLOW-UP (Day 5, last one, send as written):
+I'll close the loop after this. Reply 1 and I send the summary, 2 and I check back next quarter, or 3 and I never email again. Any number takes two seconds — silence leaves us both guessing.
+RULES: body ≤60 words, one question mark total. Subjects ≤4 words, lowercase, no punctuation tricks. Stop after the follow-up; a third email halves trust and adds nothing."""
 
 
 def main() -> None:
