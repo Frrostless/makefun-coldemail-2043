@@ -7,15 +7,15 @@ that sends as written.
 
 import os
 
-ENTRY = """FORMULA — peer proof + small pilot. Fill 7 brackets; keep every claim checkable.
-SUBJECTS (pick 1): 1) how [peer] cut [pain] 2) [Company] vs [current way] 3) 14-day test, [Name]? 4) [result] in [timeframe]
+ENTRY = """FORMULA — the referral route: ask for the right person, earn the intro. Fill 6 brackets, 2 minutes each, any product.
+SUBJECTS (pick 1, ≤4 words): 1) who owns [process]? 2) [Name], wrong inbox? 3) [Company]'s [team] lead 4) one name, please
 EMAIL:
-Hi [First name] — [peer company] handled [pain] the way [Company] does now, until it cost [X hours/$] a week. They switched to [Product] for [mechanism] and got [result] in [timeframe], beside their current setup — no rip-and-replace.
-Test it likewise: 14 days, real workload, success = [one measurable target] or we walk away. Reply 'pilot' for the 5-line setup plan — no contract, no call first.
-[Your name]
-FOLLOW-UP (Day 4, send as written):
-Floating the pilot back up — 14 days, one target, walk away if it misses. Worth a try, or check back later? One word settles it.
-RULES: peer real, similar size/industry. Body ≤90 words, 1 ask, 0 links. Never name a competitor you can't prove they use. Target unmeasurable in 14 days? Shrink the target, not the honesty."""
+Hi [First name] — I help [team type] teams cut [pain] from [X hours/$] a week to [smaller number] with [Product]: [one mechanism, no jargon]. [Similar company] did it in [timeframe], same headcount.
+You may not own this at [Company]. Who does? Reply with a name and I'll write them once, mention you pointed me, and never loop you again. If it is you, reply 'me' and I send the 2-minute version instead.
+[Your name], [role]
+FOLLOW-UP (Day 4, same thread, send as written):
+Still hunting the right inbox for this. One name ends my emails to you; 'not us' ends them too. Which is it?
+RULES: 1 ask only — the name. Body ≤80 words, 0 links, 0 attachments. Tue–Thu, 8–10am their time. Never guess the owner; a wrong guess burns the referral you came for."""
 
 
 def main() -> None:
