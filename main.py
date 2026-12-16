@@ -7,15 +7,15 @@ that sends as written.
 
 import os
 
-ENTRY = """FORMULA — the referral route: ask for the right person, earn the intro. Fill 6 brackets, 2 minutes each, any product.
-SUBJECTS (pick 1, ≤4 words): 1) who owns [process]? 2) [Name], wrong inbox? 3) [Company]'s [team] lead 4) one name, please
+ENTRY = """FORMULA — 3 sentences, 1 question, breakup follow-up. Fill 6 brackets; any bracket over 30 seconds means the prospect isn't researched enough.
+SUBJECTS (pick 1): 1) [Company] + [outcome] 2) quick question, [Name] 3) [pain] at [Company]? 4) worth 60 seconds?
 EMAIL:
-Hi [First name] — I help [team type] teams cut [pain] from [X hours/$] a week to [smaller number] with [Product]: [one mechanism, no jargon]. [Similar company] did it in [timeframe], same headcount.
-You may not own this at [Company]. Who does? Reply with a name and I'll write them once, mention you pointed me, and never loop you again. If it is you, reply 'me' and I send the 2-minute version instead.
-[Your name], [role]
-FOLLOW-UP (Day 4, same thread, send as written):
-Still hunting the right inbox for this. One name ends my emails to you; 'not us' ends them too. Which is it?
-RULES: 1 ask only — the name. Body ≤80 words, 0 links, 0 attachments. Tue–Thu, 8–10am their time. Never guess the owner; a wrong guess burns the referral you came for."""
+Hi [First name] — noticed [one verifiable detail] at [Company], which usually means [pain] eats [X hours/$] a week. [Product] cuts that by [mechanism]; [similar company] saw [result] in [timeframe]. Open to a 2-line summary for your team?
+[Your name]
+P.S. Wrong person? A name to try instead helps.
+FOLLOW-UP (Day 5, last one, send as written):
+I'll close the loop after this. Reply 1 and I send the summary, 2 and I check back next quarter, or 3 and I never email again. Any number takes two seconds — silence leaves us both guessing.
+RULES: body ≤60 words, one question mark total. Subjects ≤4 words, lowercase, no punctuation tricks. Stop after the follow-up; a third email halves trust and adds nothing."""
 
 
 def main() -> None:
