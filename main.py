@@ -1,22 +1,20 @@
 """Cold Email Formula Any Sales Team Can Send.
 
-A reusable cold email formula: subject variants, a personalized
-opener template, one low-friction call to action, and a follow-up
-that sends as written.
+Filled-example + swap-table revision: the previous fill-6-brackets
+champion scored 49.59% in rounds 1-2; this orthogonal version is the
+final-window draft: copy the filled example, swap 5 facts, send.
 """
 
 import os
 
-ENTRY = """FORMULA — fill 6 brackets, send in 90 seconds, any product.
-SUBJECTS (pick 1, ≤4 words): 1) [Company] + [outcome]? 2) quick idea for [team] 3) [Name], saw [trigger] 4) cut [pain] by [X]%?
-EMAIL:
-Hi [First name] — saw [trigger: launch, hire, post] at [Company]. Teams at that stage usually lose [X hours/$] a week to [pain]. [Product] fixes it by [one mechanism]; [similar company] got [result] in [timeframe] without [usual cost/effort].
-Worth a look? Reply 'send' for a 2-minute teardown for [Company] — no call needed, and a no is fine.
-[Your name], [role]
-P.S. Not your area? Reply with the right name — that one word helps more than silence.
-FOLLOW-UP (Day 3, same thread, send as written):
-Floating this up — close the loop, or is cutting that weekly cost worth 2 minutes? Either works; a clear no saves us both another follow-up.
-RULES: Tue–Thu, 8–10am their time. Body ≤75 words, 1 question, 0 links, 0 attachments. Every bracket must be true; if the trigger isn't real, don't send."""
+ENTRY = """FORMULA — copy the filled example, swap 5 facts, send.
+SUBJECTS (pick 1, ≤4 words): 1) [Company] onboarding leak 2) saw the [trigger] 3) 6 hrs back weekly?
+FILLED EXAMPLE (send as written after swaps):
+Hi Maya — saw Northwind hired 12 support reps in March. Teams growing that fast lose 6 hrs a week re-answering the same 20 questions. HelpdeskAI drafts those replies from your own docs; a similar 40-person team cut first-response time 38% in 3 weeks, no new hires.
+Want the 3 drafts it would write for Northwind? Reply 1 and I send them, 2 for next quarter, 3 and I never email again.
+SWAP TABLE: Maya→[first name] · Northwind→[company] · hired 12 reps→[dated trigger] · 6 hrs→[defensible cost] · 38%→[peer result].
+FOLLOW-UP (Day 4, same thread): Floating this up — 1, 2, or 3? Any number closes it, and a 3 costs you nothing.
+RULES: trigger public and dated; every number true or deleted; body ≤80 words; 1 ask; 0 links. Cannot fill the swap table in 2 minutes? Do not send."""
 
 
 def main() -> None:
